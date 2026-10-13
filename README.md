@@ -1,29 +1,44 @@
 # C Programming Practice
 
-A collection of C programs written while learning systems programming on Linux.
+Short C programs I wrote while learning the language in my first year of B.Tech (EXTC). Each file is a single program you can compile and run on its own.
 
-## 📁 Contents
+## Programs
 
-- Basic I/O and data types
-- Control flow (loops, conditionals)
-- Functions and recursion
-- Arrays, pointers, and strings
-- File handling
-- Linux-based programs and exercises
+| Folder | Program | What it does |
+| --- | --- | --- |
+| `Basic/` | `hello.c` | My first program on Linux: prints a greeting |
+|  | `even_odd.c` | Says whether a number is even or odd, and positive, negative or zero |
+|  | `largestnum.c` | Finds the largest of three numbers |
+|  | `reversenum.c` | Reverses the digits of a number |
+|  | `swappingnum.c`, `swappingnumber.c` | Swap two numbers, with and without a third variable |
+|  | `compound_interest.c` | Calculates compound interest (uses `math.h`) |
+| `Numbers/` | `primenum.c` | Checks whether a number is prime |
+|  | `armstrong.c` | Checks for an Armstrong number |
+|  | `palindrome.c` | Checks whether a number is a palindrome |
+|  | `factorial.c` | Calculates a factorial |
+|  | `fibonacci.c` | Prints the Fibonacci series |
+|  | `leapyear.c` | Checks for a leap year |
+|  | `second_largest.c` | Finds the second-largest element of an array |
+|  | `calculator.c` | A four-operation calculator using `switch` |
+| `array/` | `arraysum.c` | Adds up the elements of an array |
 
-## 🛠️ Requirements
+## How to run
 
-- GCC compiler
-- Linux / WSL / any Unix-based terminal
-
-## ▶️ How to Run
+You need GCC (Linux, macOS, WSL, or MinGW on Windows).
 
 ```bash
-gcc filename.c -o output
-./output
+gcc Numbers/factorial.c -o factorial
+./factorial
 ```
 
-## 👨‍💻 Author
+Programs that use `math.h` need `-lm` on Linux:
 
-**Hardik Rawat** — [@hardikrawat910-byte](https://github.com/hardikrawat910-byte)  
-B.E. Student | Mumbai
+```bash
+gcc Basic/compound_interest.c -o compound_interest -lm
+```
+
+All programs compile with `gcc -Wall` with no errors. Older Turbo C calls such as `clrscr()`, `getch()` and `conio.h` were removed so the code builds with standard compilers.
+
+## Author
+
+**Hardik Rawat**, B.Tech Electronics & Telecommunication, SIES Graduate School of Technology · [GitHub](https://github.com/hardikrawat910-byte)

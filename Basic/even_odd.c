@@ -1,7 +1,6 @@
 #include <stdio.h>
 
 int main() {
-	 clrscr();
     int n;
     printf("Enter a value: "); // Ensure the prompt is printed before input
     scanf("%d", &n);
@@ -19,4 +18,4 @@ int main() {
         printf("Given value is zero\n");
 
     return 0;
-	}
+}

@@ -1,10 +1,8 @@
 #include <stdio.h>
-#include <conio.h>
 
 int main() {
     int a, b;
     char op;
-    clrscr();
     printf("Enter two numbers: ");
     scanf("%d %d", &a, &b);
     printf("Enter operator (+, -, etc.): ");
@@ -26,6 +24,5 @@ int main() {
         default:
             printf("Invalid operator!\n");
     }
-    getch();
     return 0;
 }
