@@ -41,4 +41,4 @@ All programs compile with `gcc -Wall` with no errors. Older Turbo C calls such a
 
 ## Author
 
-**Hardik Rawat**, B.Tech Electronics & Telecommunication, SIES Graduate School of Technology · [GitHub](https://github.com/hardikrawat910-byte)
+**Hardik Rawat**, B.Tech Electronics & Telecommunication · [GitHub](https://github.com/hardikrawat910-byte)
